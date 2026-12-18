@@ -1,0 +1,6 @@
+name: ${project.name}
+main: dev.sha256.warpModule.WarpModule
+version: ${project.version}
+core-version: ${core.version}
+description: Warps with a menu, per-warp permissions and teleport delays
+author: sha256

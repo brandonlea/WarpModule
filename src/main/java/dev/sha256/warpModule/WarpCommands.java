@@ -27,7 +27,7 @@ public final class WarpCommands {
             super("warp");
             this.module = module;
             this.service = service;
-            permission("warps.use");
+            permission(WarpModule.USE);
             description("Teleport to a warp, or open the warp menu");
             playerOnly();
             optionalArg("name", new WarpArgument(service, true));
@@ -51,7 +51,7 @@ public final class WarpCommands {
         WarpsCommand(WarpModule module, WarpService service) {
             super("warps");
             this.module = module;
-            permission("warps.use");
+            permission(WarpModule.USE);
             description("Open the warp menu");
             playerOnly();
         }

@@ -15,7 +15,7 @@ A warps module for [ShaCore](https://github.com/brandonlea/ShaCore). Set warps w
 ## Installing
 
 1. Install [ShaCore](https://github.com/brandonlea/ShaCore/releases) 1.0.0 or newer in your `plugins` folder.
-2. Put `Warps-1.0.0.jar` in `plugins/ShaCore/modules/`. **Not** in `plugins/`.
+2. Put `Warps-1.0.1.jar` in `plugins/ShaCore/modules/`. **Not** in `plugins/`.
 3. Restart the server.
 
 ## Commands and permissions
@@ -28,11 +28,13 @@ A warps module for [ShaCore](https://github.com/brandonlea/ShaCore). Set warps w
 | `/delwarp <name>` | `warps.admin` | Deletes a warp |
 | `/setwarpicon <name>` | `warps.admin` | Uses the item in your hand as the warp's menu icon |
 
-| Permission | Description |
-|---|---|
-| `warps.warp.<name>` | Access to one warp, when `permissions.per-warp` is on |
-| `warps.warp.*` | Access to every warp, when `permissions.per-warp` is on |
-| `warps.delay.bypass` | Teleports instantly, skipping the delay |
+| Permission | Default | Description |
+|---|---|---|
+| `warps.use` | Everyone | Use warps and the warp menu |
+| `warps.admin` | Operators | Create, move and delete warps, and use every locked warp |
+| `warps.warp.<name>` | Operators | Access to one warp, when `permissions.per-warp` is on |
+| `warps.warp.*` | Operators | Access to every warp, when `permissions.per-warp` is on |
+| `warps.delay.bypass` | Operators | Teleports instantly, skipping the delay |
 
 Warp names can use letters, numbers, `-` and `_`, up to 32 characters.
 
